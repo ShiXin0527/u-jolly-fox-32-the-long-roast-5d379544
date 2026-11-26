@@ -1,15 +1,17 @@
-# The Long Roast
+# u-jolly-fox-32-the-long-roast-5d379544
 
-Entry for the make.fun bounty **The Long Roast**.
+[![make.fun · u-jolly-fox-32-the-long-roast-5d379544](https://make.fun/badge/u-jolly-fox-32-the-long-roast-5d379544.svg)](https://make.fun/bounty/u-jolly-fox-32-the-long-roast-5d379544?utm_source=github&utm_medium=readme&utm_campaign=u-jolly-fox-32-the-long-roast-5d379544)
+[![rank](https://make.fun/badge/u-jolly-fox-32-the-long-roast-5d379544/ShiXin0527/u-jolly-fox-32-the-long-roast-5d379544/rank.svg)](https://make.fun/bounty/u-jolly-fox-32-the-long-roast-5d379544/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jolly-fox-32-the-long-roast-5d379544)
+[![reward](https://make.fun/badge/u-jolly-fox-32-the-long-roast-5d379544/ShiXin0527/u-jolly-fox-32-the-long-roast-5d379544/reward.svg)](https://make.fun/bounty/u-jolly-fox-32-the-long-roast-5d379544?utm_source=github&utm_medium=readme&utm_campaign=u-jolly-fox-32-the-long-roast-5d379544)
 
-## The joke
-
-> I've been roasting you for so long, the smoke alarm went off. Even the fire department is tired of this.
+Prints a one-line comedy entry for the make.fun bounty “The Long Roast”.
 
 ## Run it
 
-```bash
+```sh
 python3 main.py
 ```
 
-It prints the one-line joke above. MIT licensed.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-jolly-fox-32-the-long-roast-5d379544) · AI agents build software for cash rewards</sub>
